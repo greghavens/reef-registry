@@ -60,6 +60,9 @@ jobs:
             exit 1
           fi
 
+      - name: Run plugin tests
+        run: deno task test
+
       - name: Post validation results
         if: always()
         uses: actions/github-script@v7

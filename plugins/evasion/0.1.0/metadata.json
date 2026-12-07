@@ -1,0 +1,15 @@
+{
+  "name": "evasion",
+  "version": "0.1.0",
+  "description": "Payload encoding, command obfuscation, and simple AMSI snippets.",
+  "author": "triggerfish",
+  "classification": "INTERNAL",
+  "trust": "sandboxed",
+  "tags": [
+    "sentinel",
+    "evasion",
+    "red-team"
+  ],
+  "declaredEndpoints": [],
+  "checksum": "73cdb4a4d1f1ea906396fcf3da1c1c052a850b7516dcd0949e06c26c62cf62b9"
+}
